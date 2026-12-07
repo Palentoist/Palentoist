@@ -1,187 +1,66 @@
-<div align="center">
-
-# ⚡ Syed Shawaiz Ali
-### **Full-Stack Engineer • Real-Time Systems & Game Developer**
+<h1 align="center">Syed Shawaiz Ali</h1>
 
 <p align="center">
-  <em>"Build it. Break it. Ship it better."</em><br>
-  Engineering secure PERN/MERN platforms, real-time multiplayer systems and animation-rich web experiences.<br>
-  CS Undergrad @ <strong>NUML Islamabad</strong> • Open to Opportunities
+  <b>Developer turned infrastructure engineer</b><br/>
+  Full-stack • Linux • Networking • Automation
 </p>
 
-<!-- PURE ICONS ROW -->
 <p align="center">
-  <a href="https://github.com/Palentoist" target="_blank" rel="noopener noreferrer" title="GitHub">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="32" height="32" alt="GitHub" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/syed-shawaiz-a27176349" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/LinkedIn.svg" width="32" height="32" alt="LinkedIn" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:Shawai8009@gmail.com" target="_blank" rel="noopener noreferrer" title="Direct Email">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Gmail-Dark.svg" width="32" height="32" alt="Email" />
-  </a>
+  <a href="https://shawaizalishah.vercel.app/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/syed-shawaiz-a27176349">LinkedIn</a> •
+  <a href="mailto:Shawai8009@gmail.com">Email</a>
 </p>
 
-</div>
-
 ---
 
-## 💎 Flagship Full-Stack Platforms
+## 👋 About me
 
-Production-style applications with authentication, real-time features and clean architecture:
+I'm a Computer Science undergraduate at **NUML Islamabad** and a **NOC Engineer intern** at **[Company Name]**, where I monitor networks, triage incidents and escalate faults.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧳 Enterprise Travel & Expense System</h3>
-      <p><em>Corporate travel and expense platform with role-based access control, multi-level approval chains and real-time notifications.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎭 Mafia: Real-Time Multiplayer</h3>
-      <p><em>Social-deduction game with secret roles, night/day phases and live synchronized state across every connected player.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏡 Real Estate Management System</h3>
-      <p><em>Property platform covering listings, agent management and client inquiries, secured with token-based authentication.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 E-Commerce Platform</h3>
-      <p><em>Online storefront with cart management, product filtering and predictable global state handling.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Redux_Toolkit-593D88?style=flat-square&logo=redux&logoColor=white" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
+I started as a full-stack developer, building real-time and role-based web apps. Working in a NOC showed me the other half of the picture: how systems are deployed, monitored and kept alive. I'm now combining both, moving toward **DevOps, network automation and cloud**.
 
----
+> *Build it. Break it. Ship it better.*
 
-## 🎮 Interactive Experiences, Games & Desktop Apps
+## 🛠️ What I work with
 
-Animation, game loops and cloud-synced interfaces:
+| Area | Tools |
+| --- | --- |
+| **Infrastructure & networking** | Linux, Docker, Git, GitHub Actions, TCP/IP, routing & switching fundamentals |
+| **Backend** | Node.js, Express, PostgreSQL, MySQL, Redis, Laravel, Socket.IO, JWT |
+| **Frontend** | React, Vite, JavaScript, HTML, CSS, Bootstrap, Tailwind |
+| **Learning now** | CCNA, Python network automation, Ansible, Prometheus & Grafana, Terraform, AWS |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ Google Drive Clone</h3>
-      <p><em>Cloud storage app with file upload, folder hierarchy and real-time sync.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 GTA 6 Landing Page</h3>
-      <p><em>Immersive marketing page with scroll-driven GSAP animations and smooth transitions.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧱 TETRIS</h3>
-      <p><em>Classic Tetris built from scratch with a custom game loop, smooth animation and scoring system.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-        <img src="https://img.shields.io/badge/SFML-8CC445?style=flat-square&logo=sfml&logoColor=white" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💰 Finance Manager</h3>
-      <p><em>Desktop personal finance tracker with expense categorization and visual reports.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Swing-007396?style=flat-square" />
-      </p>
-      <p>
-        📦 <a href="https://github.com/Palentoist?tab=repositories"><strong>Code Repository</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
+## 🚀 Featured projects
 
----
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [**Enterprise Travel & Expense System**](https://github.com/Palentoist/Enterprise-Travel-Expense-System) | Role-based access control, multi-level approvals, real-time notifications | React, Node.js, PostgreSQL, Socket.IO, JWT |
+| [**Mafia Game**](https://github.com/Palentoist/Mafia-Game) | Real-time multiplayer with synchronized game state | React, Express, Socket.IO |
+| [**Real Estate Platform**](https://github.com/Palentoist/WebTechnology_RealEstateProject) | Token-based auth, listings and agent management | Laravel, PHP, MySQL |
+| **Network Config Backup & Drift Detection** *(in progress)* | Automated device config backups, diffs and alerts | Python, Netmiko, Git, GNS3 |
+| **Monitoring Stack** *(in progress)* | Metrics, logs and alerting for my own deployed apps | Docker, Prometheus, Grafana, Loki |
 
 ## 💼 Experience
 
-<table>
-  <tr>
-    <td width="70%" valign="top">
-      <h3>🔧 Software Engineering Intern: Mercurial Minds</h3>
-      <p><em>Two internship terms working on software engineering projects.</em></p>
-    </td>
-    <td width="30%" valign="top" align="right">
-      <p><strong>Jun – Aug 2024</strong><br><strong>Jun – Aug 2025</strong></p>
-    </td>
-  </tr>
-</table>
+- **NOC Engineer Intern**, [Company Name] — *[Month Year] to present*
+- **Internee**, JAZZ Tamasha — *May 2025 to Sep 2025* (React, Node.js, REST APIs, AWS EC2, live streaming operations)
+- **Software Engineering Intern**, Mercurial Minds — *Jun to Aug 2024, Jun to Aug 2025*
 
----
+## 🎯 Currently focused on
 
-## 🛠️ Tech Stack
+- Passing **CCNA**
+- Containerizing and deploying my projects with **CI/CD**
+- Automating repetitive network operations with **Python**
+- Building monitoring and alerting I can actually demo
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,tailwind,bootstrap,nodejs,express,laravel,php,postgres,mysql,mongodb,firebase,cpp,java,py,js,docker,git,vite,postman,vscode" alt="Technical Arsenal" />
-</div>
+## 📫 Let's connect
 
----
+I'm looking for junior roles in **NOC / network operations, DevOps and cloud support**.
 
-## 🎯 Currently Focused On
+- 🌐 Portfolio: [shawaizalishah.vercel.app](https://shawaizalishah.vercel.app/)
+- 💼 LinkedIn: [syed-shawaiz](https://www.linkedin.com/in/syed-shawaiz-a27176349)
+- ✉️ Email: [Shawai8009@gmail.com](mailto:Shawai8009@gmail.com)
 
-`System Design` · `Advanced React Patterns` · `AI/ML with Python` · `Open Source` · `Networking`
-
----
-
-<div align="center">
-  <p>
-    <a href="https://github.com/Palentoist">GitHub</a> • 
-    <a href="https://www.linkedin.com/in/syed-shawaiz-a27176349">LinkedIn</a> • 
-    <a href="mailto:Shawai8009@gmail.com">Shawai8009@gmail.com</a>
-  </p>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,nodejs,react,postgres,python,bash&theme=dark" alt="Tech stack icons"/>
+</p>
