@@ -15,7 +15,7 @@
 
 ## 👋 About me
 
-I'm a Computer Science undergraduate at **NUML Islamabad** and a **NOC Engineer intern** at **[Company Name]**, where I monitor networks, triage incidents and escalate faults.
+I'm a Computer Science undergraduate at **NUML Islamabad** and a **NOC Engineer intern** at **Mercurial Minds**, where I monitor networks, triage incidents and escalate faults.
 
 I started as a full-stack developer, building real-time and role-based web apps. Working in a NOC showed me the other half of the picture: how systems are deployed, monitored and kept alive. I'm now combining both, moving toward **DevOps, network automation and cloud**.
 
@@ -42,7 +42,7 @@ I started as a full-stack developer, building real-time and role-based web apps.
 
 ## 💼 Experience
 
-- **NOC Engineer Intern**, [Company Name] — *[Month Year] to present*
+- **NOC Engineer Intern**, Mercurial Minds — *Sept 2026 to present*
 - **Internee**, JAZZ Tamasha — *May 2025 to Sep 2025* (React, Node.js, REST APIs, AWS EC2, live streaming operations)
 - **Software Engineering Intern**, Mercurial Minds — *Jun to Aug 2024, Jun to Aug 2025*
 
