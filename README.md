@@ -62,5 +62,5 @@ I'm looking for junior roles in **NOC / network operations, DevOps and cloud sup
 - ✉️ Email: [Shawai8009@gmail.com](mailto:Shawai8009@gmail.com)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,nodejs,react,postgres,python,bash&theme=dark" alt="Tech stack icons"/>
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,nodejs,react,OBS,postgres,python,bash&theme=dark" alt="Tech stack icons"/>
 </p>
